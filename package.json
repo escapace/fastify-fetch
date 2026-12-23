@@ -26,7 +26,7 @@
     "fastify-plugin": "6.0.1",
     "knip": "6.56.2",
     "lefthook": "2.3.3",
-    "light-my-request": "6.8.4",
+    "light-my-request": "7.0.3",
     "mlly": "1.8.2",
     "prettier": "3.10.3",
     "prettier-config-escapace": "1.2.2",
